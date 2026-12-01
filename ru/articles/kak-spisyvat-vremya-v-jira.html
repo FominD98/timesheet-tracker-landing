@@ -7,7 +7,7 @@
 	<meta name="description" content="Списание времени в Jira Cloud и Data Center: как включить учёт времени, заполнить Log work, писать ворклоги, списывать из коммитов и через API без дублей.">
 	<link rel="canonical" href="https://timesheet-tracker.com/ru/articles/kak-spisyvat-vremya-v-jira.html">
 	<meta name="robots" content="index, follow, max-image-preview:large">
-	<meta name="author" content="Команда AI Timesheet">
+	<meta name="author" content="Команда Timesheet Tracker">
 	<meta name="theme-color" content="#f5f6fb">
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 	<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -39,7 +39,7 @@
 		"mainEntityOfPage": "https://timesheet-tracker.com/ru/articles/kak-spisyvat-vremya-v-jira.html",
 		"image": "https://timesheet-tracker.com/og-image.png",
 		"keywords": "списание времени jira, worklog jira, ворклог jira, учет времени в jira, log work, jira учет рабочего времени",
-		"author": {"@type": "Organization", "name": "AI Timesheet team", "url": "https://timesheet-tracker.com/"},
+		"author": {"@type": "Organization", "name": "Timesheet Tracker team", "url": "https://timesheet-tracker.com/"},
 		"publisher": {"@type": "Organization", "name": "Timesheet Tracker", "url": "https://timesheet-tracker.com/", "logo": {"@type": "ImageObject", "url": "https://timesheet-tracker.com/apple-touch-icon.png"}}
 	}
 	</script>
@@ -109,7 +109,7 @@
 				<p class="dek">Все способы списания времени в Jira Cloud и Data Center — от окна задачи до смарт-коммитов и REST API, — а также ошибки, из-за которых незаметно разваливается табель.</p>
 				<div class="byline">
 					<img src="/img/mark.svg" width="28" height="28" alt="">
-					<span>Автор: <b>команда AI Timesheet</b></span>
+					<span>Автор: <b>команда Timesheet Tracker</b></span>
 					<span>·</span>
 					<time datetime="2026-10-29">29 октября 2026</time>
 					<span>·</span>
@@ -245,6 +245,10 @@
 				<p>Если ваша компания использует Tempo Timesheets, время списывают в интерфейсе Tempo. Tempo хранит свои ворклоги и синхронизирует их с ворклогами Jira, поэтому записи по-прежнему видны на вкладке Work log задачи. Правила выше — правильная задача, правильная дата, понятное описание — действуют так же. Сравнение Tempo с другими вариантами есть в нашем англоязычном обзоре <a href="/articles/tempo-timesheets-alternatives.html" hreflang="en">альтернатив Tempo Timesheets</a>.</p>
 
 				<h2 id="avtomatizaciya">Как автоматизировать списание времени</h2>
+				<figure class="shot">
+					<img src="/img/app/ru-ru/03.webp" width="1280" height="720" loading="lazy" decoding="async" alt="AI разбирает ваш день. Один клик — и каждый блок на своей задаче в Jira.">
+					<figcaption>AI разбирает ваш день. Один клик — и каждый блок на своей задаче в Jira.</figcaption>
+				</figure>
 				<p>Всё описанное выше предполагает, что вы помните, что делали. Это и есть слабое место. К пятнице большинство восстанавливает неделю по приглашениям в календаре, истории чатов и догадкам, и в итоге недосписывает мелочи: двадцатиминутное ревью, быструю проверку прода.</p>
 				<p>Надёжнее восстанавливать день по активности, которая и так остаётся на компьютере:</p>
 				<ul>
@@ -255,6 +259,10 @@
 				<p>Дальше инструмент готовит ворклоги, а вы их утверждаете. Так работает <a href="/ru/">Timesheet Tracker — автоматический табель для Jira в Windows</a>. Он живёт в трее и записывает активную программу, заголовок окна, домен вкладки браузера и время простоя или блокировки — локально, на вашем компьютере. Ключи Jira в заголовках, адресах и ветках git находятся на устройстве, без AI. Остаток раскладывает кнопка <b>«Разобрать день»</b>: AI назначает оставшиеся отрезки задачам и пишет по одному ворклогу на задачу. Для этого уходят только замаскированные заголовки, названия программ, домены и длительности — никогда полные адреса, содержимое страниц, скриншоты, нажатия клавиш или ваш токен Jira. Есть и режим <b>«Без AI»</b>.</p>
 				<p>Вы просматриваете черновики, при необходимости нажимаете <b>«Сменить задачу»</b> или <b>«Не работа»</b>, затем <b>«Подтвердить день»</b> и <b>«Отправить в Jira»</b>. Ворклоги уходят в Jira Cloud или Server / Data Center без дублей, а <b>«Экспорт CSV»</b> выгрузит день в файл. Скриншотов и отчётов руководителю нет: приложение сделано для тех, кто сам списывает своё время. Скачивание из Microsoft Store бесплатное, первые 14 дней Pro тоже бесплатны.</p>
 
+				<figure class="shot">
+					<img src="/img/app/ru-ru/06.webp" width="1280" height="720" loading="lazy" decoding="async" alt="В Jira одной кнопкой. Jira Cloud и Jira Server / Data Center. Без дублей, с автоповтором.">
+					<figcaption>В Jira одной кнопкой. Jira Cloud и Jira Server / Data Center. Без дублей, с автоповтором.</figcaption>
+				</figure>
 				<h2 id="faq">Частые вопросы</h2>
 				<h3>Почему в задаче Jira нет кнопки Log work?</h3>
 				<p>Почти всегда дело в настройках. Либо учёт времени выключен для всего сайта, либо у вас нет права Work on issues в схеме разрешений проекта, либо поле Time tracking убрали с экрана задачи. Начните с экранов: чаще всего кнопка пропадает после того, как кто-то отредактировал схему экранов.</p>

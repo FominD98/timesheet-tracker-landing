@@ -3,6 +3,7 @@
 > Timesheet Tracker is a Windows desktop app (Microsoft Store title: "Time Tracker & Timesheet - AI for Jira") that fills your Jira timesheet for you. It runs in the tray, passively records your working day on your own PC, finds Jira issue keys automatically, lets AI sort the rest when you ask, and drafts one worklog per task. You review and confirm; the worklogs go to Jira Cloud or Jira Server/Data Center, or to a CSV file.
 
 Key facts:
+- Names: the product and website are "Timesheet Tracker". Microsoft Store title: "Time Tracker & Timesheet - AI for Jira", Store ID 9N1VML91Q1LX, publisher name in the Store: HorusL. All refer to the same app.
 - Platform: Windows. Available in the Microsoft Store: https://apps.microsoft.com/detail/9n1vml91q1lx
 - Price: free download from the Microsoft Store with a 14-day free trial of Pro (no card). Then Pro is $9.99/month or $79/year (yearly is the default, about $6.58/month, 34% less). No free-forever tier. Without a subscription the app keeps recording and shows your day (7-day history, CSV export for today); sending worklogs to Jira and AI sorting need Pro.
 - Who it is for: individuals who must log time in Jira (developers, analysts, consultants, agencies). Not an employee-monitoring tool: no screenshots, no keystroke logging, no manager dashboards or team reports.
@@ -26,6 +27,18 @@ Key facts:
 - [AI timesheet: can AI fill your timesheet?](https://timesheet-tracker.com/articles/ai-timesheet.html): how an AI timesheet pipeline works, what data it needs, risks and mitigations
 - [Automatic time tracking software for Windows](https://timesheet-tracker.com/articles/automatic-time-tracking-software-windows.html): how passive tracking works, privacy checklist, comparison of desktop auto-trackers
 - [Tempo Timesheets alternatives](https://timesheet-tracker.com/articles/tempo-timesheets-alternatives.html): Jira add-ons vs desktop auto-trackers vs general trackers
+
+## Free tools
+
+- [Jira time calculator: 1w 2d 3h 30m to hours](https://timesheet-tracker.com/tools/jira-time-calculator.html): converts Jira durations (1w 2d 3h 30m) to hours, days and timeSpentSeconds with custom working-time settings
+- [Work hours calculator for your weekly timesheet](https://timesheet-tracker.com/tools/work-hours-calculator.html): weekly timesheet calculator with breaks, overnight shifts, decimal hours, overtime and CSV export
+
+## Comparisons
+
+- [7pace Timetracker vs Tempo Timesheets for Jira](https://timesheet-tracker.com/compare/7pace-vs-tempo.html): 7pace Timetracker vs Tempo Timesheets: hosting, capture, storage, AI and Cloud prices, checked December 2026
+- [Memtime alternative for Jira on Windows](https://timesheet-tracker.com/compare/memtime-alternative.html): Memtime vs Timesheet Tracker: local capture in both, rules vs Jira keys and AI, Data Center support, price
+- [Timely alternative for Jira: local-first vs cloud AI](https://timesheet-tracker.com/compare/timely-alternative.html): Timely vs Timesheet Tracker: cloud vs local activity timeline, the AI step, Jira Cloud and Data Center, price
+- [Clockify for Jira: how the integration works](https://timesheet-tracker.com/compare/clockify-jira.html): how the Clockify Jira 2-way sync works, its Auto tracker and plans, compared with an automatic worklog drafter
 
 ## Comparison summary
 

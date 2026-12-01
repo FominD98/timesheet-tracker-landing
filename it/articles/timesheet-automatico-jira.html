@@ -7,7 +7,7 @@
 	<meta name="description" content="Come compilare il timesheet in Jira senza ricostruire la settimana a memoria: rilevazione ore automatica, worklog per commessa, buone pratiche e FAQ.">
 	<link rel="canonical" href="https://timesheet-tracker.com/it/articles/timesheet-automatico-jira.html">
 	<meta name="robots" content="index, follow, max-image-preview:large">
-	<meta name="author" content="AI Timesheet team">
+	<meta name="author" content="Timesheet Tracker team">
 	<meta name="theme-color" content="#f5f6fb">
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 	<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -38,7 +38,7 @@
 		"inLanguage": "it",
 		"mainEntityOfPage": "https://timesheet-tracker.com/it/articles/timesheet-automatico-jira.html",
 		"image": "https://timesheet-tracker.com/og-image.png",
-		"author": {"@type": "Organization", "name": "AI Timesheet team", "url": "https://timesheet-tracker.com/it/"},
+		"author": {"@type": "Organization", "name": "Timesheet Tracker team", "url": "https://timesheet-tracker.com/it/"},
 		"publisher": {"@type": "Organization", "name": "Timesheet Tracker", "url": "https://timesheet-tracker.com/", "logo": {"@type": "ImageObject", "url": "https://timesheet-tracker.com/apple-touch-icon.png"}}
 	}
 	</script>
@@ -108,7 +108,7 @@
 				<p class="dek">Il timesheet di fine settimana è quasi tutto memoria: cosa hai fatto martedì, per quale cliente, su quale ticket. Ecco come funziona la rilevazione ore automatica in Jira, cosa si può davvero automatizzare e cosa deve restare una tua decisione.</p>
 				<div class="byline">
 					<img src="/img/mark.svg" width="28" height="28" alt="">
-					<span>Di <b>AI Timesheet team</b></span>
+					<span>Di <b>Timesheet Tracker team</b></span>
 					<span>·</span>
 					<time datetime="2026-10-29">29 ottobre 2026</time>
 					<span>·</span>
@@ -196,10 +196,18 @@
 				</ul>
 
 				<h2 id="timesheet-tracker">Come lo fa Timesheet Tracker</h2>
+				<figure class="shot">
+					<img src="/img/app/it-it/03.webp" width="1280" height="720" loading="lazy" decoding="async" alt="L'IA ordina la tua giornata. Un clic assegna ogni blocco al task Jira giusto.">
+					<figcaption>L'IA ordina la tua giornata. Un clic assegna ogni blocco al task Jira giusto.</figcaption>
+				</figure>
 				<p><a href="/it/">Timesheet Tracker</a> (nel Microsoft Store: «Registro ore e timesheet - IA per Jira») è un’app per Windows costruita esattamente su questo flusso. Sta nell’area di notifica e registra programma attivo, titolo della finestra, dominio del browser e inattività, tutto in un database locale sul tuo PC. Le chiavi Jira nei titoli, negli URL e nei branch git vengono abbinate in locale, senza IA.</p>
 				<p>Quando premi <strong>«Ordina la mia giornata»</strong>, l’IA assegna i blocchi rimanenti alle tue attività Jira e scrive un testo di worklog per attività, anche in italiano. All’IA arrivano solo titoli mascherati (e-mail, numeri, token e percorsi vengono nascosti), nomi dei programmi, domini e durate; mai screenshot, URL completi, ciò che digiti o il tuo token Jira. Con «Cambia attività» e «Non lavoro» correggi ciò che non torna, poi «Conferma giornata» e «Invia a Jira»: i worklog vanno su Jira Cloud o Jira Server / Data Center senza duplicati. In alternativa, «Esporta CSV» ti dà il foglio ore della giornata. Se preferisci, la modalità «Senza IA» lavora solo con le chiavi Jira e l’assegnazione manuale.</p>
 				<p>Non ci sono dashboard per il responsabile né report del team: è uno strumento per chi registra le proprie ore, non un sistema di rilevazione presenze.</p>
 
+				<figure class="shot">
+					<img src="/img/app/it-it/06.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Su Jira con un clic. Jira Cloud e Jira Server / Data Center. Niente duplicati, nuovi tentativi automatici.">
+					<figcaption>Su Jira con un clic. Jira Cloud e Jira Server / Data Center. Niente duplicati, nuovi tentativi automatici.</figcaption>
+				</figure>
 				<h2 id="faq">Domande frequenti</h2>
 				<h3>Che differenza c’è tra timesheet e rilevazione presenze?</h3>
 				<p>La rilevazione presenze registra quando una persona entra ed esce dal lavoro e serve all’ufficio del personale. Il timesheet, o foglio ore, dice su quali attività, progetti o commesse sono state spese le ore lavorate e serve a fatturare, a controllare i budget e a stimare meglio. In Jira il timesheet è fatto di worklog sulle singole issue.</p>

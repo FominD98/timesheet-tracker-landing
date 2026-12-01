@@ -2970,6 +2970,28 @@ a.store-badge:hover {
 	font-style: normal;
 }
 
+.prose figure.shot {
+	margin: 1.8em 0 2em;
+}
+
+.prose figure.shot img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 16px;
+	border: 1px solid var(--line2);
+	box-shadow: var(--shadow-card);
+	background: #f2f2fa;
+}
+
+.prose figure.shot figcaption {
+	margin-top: 10px;
+	font-size: 14.5px;
+	line-height: 1.45;
+	color: var(--muted);
+	text-align: center;
+}
+
 .prose table {
 	width: 100%;
 	border-collapse: collapse;
@@ -3601,4 +3623,147 @@ h3,
 
 .tt .m-d .cta small {
 	display: none;
+}
+
+/* ---------- free tools (/tools/) ---------- */
+.tool {
+	margin: 0 0 2em;
+	padding: 24px;
+	border-radius: 20px;
+	background: #fff;
+	border: 1px solid var(--line2);
+	box-shadow: var(--shadow-card);
+}
+
+.tool h2 {
+	margin-top: 0;
+}
+
+.tool-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 16px;
+	align-items: flex-end;
+	margin: 0 0 16px;
+}
+
+.tool label {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--ink2);
+}
+
+.tool input,
+.tool select {
+	font: inherit;
+	font-size: 16px;
+	padding: 10px 12px;
+	border-radius: 12px;
+	border: 1px solid var(--line2);
+	background: #fbfbfe;
+	color: var(--ink);
+	min-width: 0;
+}
+
+.tool input:focus,
+.tool select:focus {
+	outline: 2px solid var(--accent);
+	outline-offset: 1px;
+}
+
+.tool input.wide {
+	width: min(100%, 360px);
+	font-family: var(--mono);
+}
+
+.tool input.num {
+	width: 96px;
+}
+
+.tool .out {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 12px;
+	margin: 8px 0 0;
+}
+
+.tool .out div {
+	padding: 14px 16px;
+	border-radius: 14px;
+	background: rgba(79, 70, 229, 0.06);
+	border: 1px solid rgba(79, 70, 229, 0.14);
+}
+
+.tool .out small {
+	display: block;
+	font-size: 12.5px;
+	color: var(--muted);
+	margin-bottom: 4px;
+}
+
+.tool .out b {
+	font-size: 20px;
+	font-family: var(--mono);
+	color: var(--ink);
+	word-break: break-word;
+}
+
+.tool .err {
+	color: #b42318;
+	font-size: 14.5px;
+	min-height: 1.4em;
+	margin: 6px 0 0;
+}
+
+.tool table.week {
+	display: table;
+	overflow: visible;
+	margin: 0 0 12px;
+}
+
+.tool table.week input {
+	width: 100%;
+	padding: 8px 8px;
+	font-size: 15px;
+}
+
+.tool table.week td,
+.tool table.week th {
+	padding: 6px 6px;
+	vertical-align: middle;
+}
+
+.tool table.week input.brk {
+	max-width: 96px;
+}
+
+.tool table.week td.h {
+	font-family: var(--mono);
+	white-space: nowrap;
+	text-align: right;
+}
+
+.tool .btns {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 14px;
+}
+
+@media (max-width: 640px) {
+	.tool {
+		padding: 16px;
+	}
+
+	.tool table.week {
+		display: block;
+		overflow-x: auto;
+	}
+
+	.tool table.week input {
+		min-width: 92px;
+	}
 }

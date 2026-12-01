@@ -7,7 +7,7 @@
 	<meta name="description" content="Can AI fill your timesheet? What an AI timesheet can and can't do, how the pipeline works, what data it needs, and how to pick an AI time tracker.">
 	<link rel="canonical" href="https://timesheet-tracker.com/articles/ai-timesheet.html">
 	<meta name="robots" content="index, follow, max-image-preview:large">
-	<meta name="author" content="AI Timesheet team">
+	<meta name="author" content="Timesheet Tracker team">
 	<meta name="theme-color" content="#f5f6fb">
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 	<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -37,7 +37,7 @@
 		"inLanguage": "en",
 		"mainEntityOfPage": "https://timesheet-tracker.com/articles/ai-timesheet.html",
 		"image": "https://timesheet-tracker.com/og-image.png",
-		"author": {"@type": "Organization", "name": "AI Timesheet team", "url": "https://timesheet-tracker.com/"},
+		"author": {"@type": "Organization", "name": "Timesheet Tracker team", "url": "https://timesheet-tracker.com/"},
 		"publisher": {"@type": "Organization", "name": "Timesheet Tracker", "url": "https://timesheet-tracker.com/", "logo": {"@type": "ImageObject", "url": "https://timesheet-tracker.com/apple-touch-icon.png"}}
 	}
 	</script>
@@ -95,7 +95,7 @@
 				<p class="dek">AI can do most of the boring part of a timesheet, but not all of it. Here is how a well-built AI timesheet works, what data it needs, and where you still have to stay in the loop.</p>
 				<div class="byline">
 					<img src="/img/mark.svg" width="28" height="28" alt="">
-					<span>By <b>AI Timesheet team</b></span>
+					<span>By <b>Timesheet Tracker team</b></span>
 					<span>·</span>
 					<time datetime="2026-10-19">October 19, 2026</time>
 					<span>·</span>
@@ -143,6 +143,10 @@
 				<h3>6. Post to the system of record, idempotently</h3>
 				<p>Finally, the confirmed entries go to Jira (or wherever your time officially lives). The posting step has to be idempotent: if you confirm twice, the network drops halfway, or you re-run yesterday, you must not end up with duplicate worklogs. That means tracking what was already sent and updating rather than re-creating. For the manual alternative, see <a href="/articles/how-to-log-time-in-jira.html">how to log time in Jira</a>.</p>
 
+				<figure class="shot">
+					<img src="/img/app/en-us/03.webp" width="1280" height="720" loading="lazy" decoding="async" alt="AI sorts your whole day. One click matches every block to the right Jira task.">
+					<figcaption>AI sorts your whole day. One click matches every block to the right Jira task.</figcaption>
+				</figure>
 				<h2 id="data">What data the AI actually needs</h2>
 				<p>The temptation in AI products is to send everything "for context." For timesheets, that is unnecessary and risky. The classification problem is small and needs very little input.</p>
 				<table>
@@ -180,6 +184,10 @@
 				</table>
 				<p>Reviewing this takes a minute or two. The flagged 30 minutes might really be release notes, or it might be a document for something else entirely; you decide. And the 40-minute customer call you took on your phone? It is not here, because the computer never saw it. You add it by hand. That gap is exactly why review is not optional.</p>
 
+				<figure class="shot">
+					<img src="/img/app/en-us/05.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Review and fix in one click. Unsure block? Pick another task or mark it as not work.">
+					<figcaption>Review and fix in one click. Unsure block? Pick another task or mark it as not work.</figcaption>
+				</figure>
 				<h2 id="risks">Risks and how to mitigate them</h2>
 				<h3>Hallucinated tasks</h3>
 				<p>An unconstrained model will happily invent a plausible-sounding task key. The fix is structural: the model may only choose from the candidate list you supply, and any answer outside the list is discarded. "None of these" must be a valid answer.</p>
@@ -280,6 +288,12 @@
 						<li><a href="/articles/tempo-timesheets-alternatives.html">Tempo alternatives</a></li>
 						<li><a href="/articles/fill-timesheet-in-10-minutes.html">Timesheet in 10 minutes</a></li>
 						<li><a href="/articles/ai-timesheet.html">AI timesheet</a></li>
+						<li><a href="/tools/jira-time-calculator.html">Jira time calculator</a></li>
+						<li><a href="/tools/work-hours-calculator.html">Work hours calculator</a></li>
+						<li><a href="/compare/7pace-vs-tempo.html">7pace vs Tempo</a></li>
+						<li><a href="/compare/memtime-alternative.html">Memtime alternative</a></li>
+						<li><a href="/compare/timely-alternative.html">Timely alternative</a></li>
+						<li><a href="/compare/clockify-jira.html">Clockify for Jira</a></li>
 					</ul>
 				</div>
 				<div>

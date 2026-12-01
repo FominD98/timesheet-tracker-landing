@@ -7,7 +7,7 @@
 	<meta name="description" content="Как вести табель учёта рабочего времени в ИТ: чем Т-13 отличается от ворклогов Jira, как сводить баланс рабочего времени и заполнять табель автоматически.">
 	<link rel="canonical" href="https://timesheet-tracker.com/ru/articles/tabel-ucheta-rabochego-vremeni.html">
 	<meta name="robots" content="index, follow, max-image-preview:large">
-	<meta name="author" content="Команда AI Timesheet">
+	<meta name="author" content="Команда Timesheet Tracker">
 	<meta name="theme-color" content="#f5f6fb">
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 	<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -39,7 +39,7 @@
 		"mainEntityOfPage": "https://timesheet-tracker.com/ru/articles/tabel-ucheta-rabochego-vremeni.html",
 		"image": "https://timesheet-tracker.com/og-image.png",
 		"keywords": "табель учета рабочего времени, баланс рабочего времени, табель Т-13, учет рабочего времени, автоматический учет времени, ворклоги Jira",
-		"author": {"@type": "Organization", "name": "AI Timesheet team", "url": "https://timesheet-tracker.com/"},
+		"author": {"@type": "Organization", "name": "Timesheet Tracker team", "url": "https://timesheet-tracker.com/"},
 		"publisher": {"@type": "Organization", "name": "Timesheet Tracker", "url": "https://timesheet-tracker.com/", "logo": {"@type": "ImageObject", "url": "https://timesheet-tracker.com/apple-touch-icon.png"}}
 	}
 	</script>
@@ -109,7 +109,7 @@
 				<p class="dek">Кадровый табель Т-13, ворклоги в Jira и баланс рабочего времени: чем они отличаются, где обычно теряются часы и как собирать табель из того, что и так происходит на вашем компьютере.</p>
 				<div class="byline">
 					<img src="/img/mark.svg" width="28" height="28" alt="">
-					<span>Автор: <b>команда AI Timesheet</b></span>
+					<span>Автор: <b>команда Timesheet Tracker</b></span>
 					<span>·</span>
 					<time datetime="2026-10-29">29 октября 2026</time>
 					<span>·</span>
@@ -227,11 +227,19 @@
 				<p>Для табеля всё это не нужно. Достаточно знать, какая программа была активна, какой у окна заголовок и был ли человек за компьютером. А если эти данные хранятся на компьютере самого сотрудника и наружу уходят только подтверждённые им ворклоги, это уже не контроль, а личный инструмент.</p>
 
 				<h2 id="timesheet-tracker">Как это устроено в Timesheet Tracker</h2>
+				<figure class="shot">
+					<img src="/img/app/ru-ru/03.webp" width="1280" height="720" loading="lazy" decoding="async" alt="AI разбирает ваш день. Один клик — и каждый блок на своей задаче в Jira.">
+					<figcaption>AI разбирает ваш день. Один клик — и каждый блок на своей задаче в Jira.</figcaption>
+				</figure>
 				<p><a href="/ru/">Timesheet Tracker</a> — приложение для Windows, которое заполняет проектный табель в Jira за вас. Оно живёт в трее и записывает активную программу, заголовок окна, домен вкладки браузера и время простоя или блокировки экрана. Всё хранится локально на вашем компьютере, скриншотов и кейлоггера нет.</p>
 				<p>Ключи Jira в заголовках окон, адресах и ветках git распознаются на компьютере, без AI. Остаток дня раскладывает кнопка <b>«Разобрать день»</b>: AI предлагает задачи и пишет по одному тексту ворклога на задачу. В AI при этом уходят только замаскированные заголовки окон, названия программ, домены и длительности — никогда не полные адреса, содержимое страниц или ваш токен Jira. Если не хотите отправлять ничего, есть режим <b>«Без AI»</b>.</p>
 				<p>Шкала нормы в 8 часов показывает, что уже разложено по задачам, что отмечено как <b>«Не работа»</b> и что ещё не разобрано, — тот самый баланс рабочего времени, только за день. Сомнительный отрезок можно исправить кнопкой <b>«Сменить задачу»</b>, затем нажать <b>«Подтвердить день»</b> и <b>«Отправить в Jira»</b>. Ворклоги уходят в Jira Cloud или Jira Server / Data Center без дублей, а <b>«Экспорт CSV»</b> пригодится, если часы нужно сверить с кадровым табелем или передать в другую систему.</p>
 				<p>Скачивание бесплатное, первые 14 дней Pro тоже бесплатны, без карты. Затем Pro стоит $9.99 в месяц или $79 в год. О том, как работает списание времени в самой Jira, читайте в гайде <a href="/ru/articles/kak-spisyvat-vremya-v-jira.html">«Как списывать время в Jira»</a>.</p>
 
+				<figure class="shot">
+					<img src="/img/app/ru-ru/06.webp" width="1280" height="720" loading="lazy" decoding="async" alt="В Jira одной кнопкой. Jira Cloud и Jira Server / Data Center. Без дублей, с автоповтором.">
+					<figcaption>В Jira одной кнопкой. Jira Cloud и Jira Server / Data Center. Без дублей, с автоповтором.</figcaption>
+				</figure>
 				<h2 id="faq">Частые вопросы</h2>
 				<h3>Обязательно ли вести табель по форме Т-13?</h3>
 				<p>Для коммерческих организаций — нет. С 2013 года, после вступления в силу закона № 402-ФЗ «О бухгалтерском учёте», унифицированные формы первичных документов, включая Т-12 и Т-13, перестали быть обязательными: компания может утвердить собственную форму. Обязанность вести учёт фактически отработанного времени при этом осталась — она закреплена в статье 91 Трудового кодекса. Для государственных и бюджетных учреждений действуют свои формы, например 0504421.</p>

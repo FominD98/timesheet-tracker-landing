@@ -7,7 +7,7 @@
 	<meta name="description" content="Urenregistratie in Jira zonder gedoe: tijdregistratie aanzetten, worklogs boeken, uren per project bijhouden en een urenstaat voor je klant maken.">
 	<link rel="canonical" href="https://timesheet-tracker.com/nl/articles/urenregistratie-jira.html">
 	<meta name="robots" content="index, follow, max-image-preview:large">
-	<meta name="author" content="AI Timesheet team">
+	<meta name="author" content="Timesheet Tracker team">
 	<meta name="theme-color" content="#f5f6fb">
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 	<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -39,7 +39,7 @@
 		"mainEntityOfPage": "https://timesheet-tracker.com/nl/articles/urenregistratie-jira.html",
 		"image": "https://timesheet-tracker.com/og-image.png",
 		"keywords": "urenregistratie, uren bijhouden, urenregistratie app, Jira, worklog, urenstaat, tijdregistratie, tijdschrijven",
-		"author": {"@type": "Organization", "name": "AI Timesheet team", "url": "https://timesheet-tracker.com/"},
+		"author": {"@type": "Organization", "name": "Timesheet Tracker team", "url": "https://timesheet-tracker.com/"},
 		"publisher": {"@type": "Organization", "name": "Timesheet Tracker", "url": "https://timesheet-tracker.com/", "logo": {"@type": "ImageObject", "url": "https://timesheet-tracker.com/apple-touch-icon.png"}}
 	}
 	</script>
@@ -108,7 +108,7 @@
 				<p class="dek">Hoe je tijdregistratie in Jira inricht, worklogs boekt die kloppen, uren per klant of project terugvindt en daar een urenstaat van maakt — plus hoe je het grootste deel automatiseert.</p>
 				<div class="byline">
 					<img src="/img/mark.svg" width="28" height="28" alt="">
-					<span>Door <b>AI Timesheet team</b></span>
+					<span>Door <b>Timesheet Tracker team</b></span>
 					<span>·</span>
 					<time datetime="2026-10-29">29 oktober 2026</time>
 					<span>·</span>
@@ -194,10 +194,18 @@
 				</ul>
 
 				<h2 id="automatiseren">Urenregistratie automatiseren</h2>
+				<figure class="shot">
+					<img src="/img/app/nl-nl/03.webp" width="1280" height="720" loading="lazy" decoding="async" alt="AI sorteert je dag. Eén klik koppelt elk blok aan de juiste Jira-taak.">
+					<figcaption>AI sorteert je dag. Eén klik koppelt elk blok aan de juiste Jira-taak.</figcaption>
+				</figure>
 				<p>Er zijn grofweg drie manieren om je uren bij te houden zonder alles handmatig in te typen: een stopwatch-app die je per taak start en stopt, een Jira-add-on zoals Tempo die suggesties doet, of een desktop-tracker die je werkdag automatisch vastlegt. Een stopwatch werkt alleen als je hem niet vergeet; automatische tijdregistratie werkt altijd, maar je moet goed kijken waar je gegevens heen gaan.</p>
 				<p>Dat is het idee achter <a href="/nl/">Timesheet Tracker, een urenregistratie app voor Jira op Windows</a>. De app draait in het systeemvak en legt het actieve programma, de venstertitel, het domein in de browser en je inactiviteit vast — lokaal op je pc, zonder screenshots en zonder keylogger. Staat er een Jira-sleutel zoals <code>CASE-1423</code> in een venstertitel of git-branch, dan gaat die tijd meteen naar die taak, zonder AI. Aan het eind van de dag klik je op <b>Mijn dag sorteren</b>: AI wijst de overige blokken toe aan je Jira-taken en schrijft per taak één worklogtekst. Alleen gemaskeerde titels, programmanamen, domeinen en tijdsduur gaan daarvoor de deur uit; met de modus <b>Zonder AI</b> gaat er helemaal niets naar AI.</p>
 				<p>Daarna controleer jij: met <b>Taak wijzigen</b> zet je een blok op een andere taak, met <b>Geen werk</b> haal je het uit je uren, en met <b>Dag bevestigen</b> keur je de dag goed. <b>Naar Jira sturen</b> zet de worklogs in Jira Cloud of Jira Server / Data Center, zonder dubbele boekingen als je opnieuw verstuurt. Met <b>CSV exporteren</b> houd je je eigen urenstaat per taak. Het is een persoonlijke tool, geen prikklok of tijdregistratiesysteem voor je werkgever: er zijn geen rapporten voor je leidinggevende. Wil je eerst kijken? De <b>Demomodus</b> laat het hele proces zien op een voorbeelddag, zonder Jira.</p>
 
+				<figure class="shot">
+					<img src="/img/app/nl-nl/06.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Met één klik naar Jira. Jira Cloud en Jira Server / Data Center. Zonder duplicaten, met automatische herhaalpogingen.">
+					<figcaption>Met één klik naar Jira. Jira Cloud en Jira Server / Data Center. Zonder duplicaten, met automatische herhaalpogingen.</figcaption>
+				</figure>
 				<h2 id="faq">Veelgestelde vragen</h2>
 				<div class="faq">
 					<details><summary>Heeft Jira standaard urenregistratie?</summary><div class="a"><p>Ja. Jira Cloud en Jira Server / Data Center hebben ingebouwde tijdregistratie: je boekt worklogs op een issue met de tijd, de startdatum en een omschrijving. Een beheerder moet tijdregistratie wel aanzetten, het veld Time tracking moet op de schermen van het project staan en je hebt de permissie Work on issues nodig. Voor uitgebreide urenstaten en rapportages per klant gebruiken veel teams een add-on zoals Tempo.</p></div></details>

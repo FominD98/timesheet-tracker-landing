@@ -7,7 +7,7 @@
 	<meta name="description" content="Кадровий табель обліку робочого часу і ворклоги в Jira — не одне й те саме. Як розробнику вести облік часу точно, щодня і без ручного введення.">
 	<link rel="canonical" href="https://timesheet-tracker.com/uk/articles/tabel-obliku-robochogo-chasu.html">
 	<meta name="robots" content="index, follow, max-image-preview:large">
-	<meta name="author" content="AI Timesheet team">
+	<meta name="author" content="Timesheet Tracker team">
 	<meta name="theme-color" content="#f5f6fb">
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 	<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -38,7 +38,7 @@
 		"inLanguage": "uk",
 		"mainEntityOfPage": "https://timesheet-tracker.com/uk/articles/tabel-obliku-robochogo-chasu.html",
 		"image": "https://timesheet-tracker.com/og-image.png",
-		"author": {"@type": "Organization", "name": "AI Timesheet team", "url": "https://timesheet-tracker.com/uk/"},
+		"author": {"@type": "Organization", "name": "Timesheet Tracker team", "url": "https://timesheet-tracker.com/uk/"},
 		"publisher": {"@type": "Organization", "name": "Timesheet Tracker", "url": "https://timesheet-tracker.com/", "logo": {"@type": "ImageObject", "url": "https://timesheet-tracker.com/apple-touch-icon.png"}}
 	}
 	</script>
@@ -109,7 +109,7 @@
 				<p class="dek">У розробника фактично два табелі: кадровий, який веде бухгалтерія, і ворклоги в Jira, які він заповнює сам. Розбираємося, чим вони відрізняються, де їх найчастіше плутають і як вести облік робочого часу з даних, а не з пам’яті.</p>
 				<div class="byline">
 					<img src="/img/mark.svg" width="28" height="28" alt="">
-					<span>Автор: <b>AI Timesheet team</b></span>
+					<span>Автор: <b>Timesheet Tracker team</b></span>
 					<span>·</span>
 					<time datetime="2026-10-29">29 жовтня 2026</time>
 					<span>·</span>
@@ -185,6 +185,10 @@
 				</div>
 
 				<h2 id="avtomatychnyi-oblik">Автоматичний облік часу: табель з даних, а не з пам’яті</h2>
+				<figure class="shot">
+					<img src="/img/app/uk-ua/03.webp" width="1280" height="720" loading="lazy" decoding="async" alt="AI розбирає ваш день. Один клік — і кожен блок на своїй задачі в Jira.">
+					<figcaption>AI розбирає ваш день. Один клік — і кожен блок на своїй задачі в Jira.</figcaption>
+				</figure>
 				<p>Найповільніша частина — відновити, що ви робили. Саме її можна віддати програмі. Пасивний трекер часу у фоні записує, яка програма була активна, заголовок вікна і домен сайту, а також коли ви відійшли від комп’ютера. Цього вистачає, щоб у кінці дня побачити день по відрізках — і зіставити їх із задачами.</p>
 				<p>Так працює <a href="/uk/">Timesheet Tracker</a> — застосунок для Windows, який живе в системному треї. Ключі задач Jira в заголовках вікон, адресах і гілках git він знаходить локально, без AI. Решту дня розкладає кнопка <strong>«Розібрати день»</strong>: AI зіставляє відрізки з вашими задачами Jira і пише один текст ворклогу на кожну задачу — зокрема українською. Далі ви перевіряєте: можна <strong>«Змінити задачу»</strong>, позначити відрізок як <strong>«Не робота»</strong>, виправити текст, а потім <strong>«Підтвердити день»</strong> і <strong>«Надіслати в Jira»</strong>. Ворклоги потрапляють у Jira Cloud або Jira Server / Data Center без дублів. Якщо звіт для акта потрібен у таблиці, є <strong>«Експорт CSV»</strong>.</p>
 				<p>Про приватність: це особистий інструмент, а не стеження за співробітниками. Активність зберігається на вашому комп’ютері, немає скриншотів, кейлогера та звітів керівнику. В AI замасковані заголовки вікон і тривалість відрізків ідуть лише після натискання «Розібрати день», а в режимі <strong>«Без AI»</strong> туди не йде нічого: ключі Jira зіставляються локально, решту ви розподіляєте вручну.</p>
@@ -200,6 +204,10 @@
 					<li>Якщо ви ФОП — CSV-вивантаження за місяць готове до акта.</li>
 				</ul>
 
+				<figure class="shot">
+					<img src="/img/app/uk-ua/06.webp" width="1280" height="720" loading="lazy" decoding="async" alt="У Jira одним кліком. Jira Cloud і Jira Server / Data Center. Без дублів, з автоповтором.">
+					<figcaption>У Jira одним кліком. Jira Cloud і Jira Server / Data Center. Без дублів, з автоповтором.</figcaption>
+				</figure>
 				<h2 id="faq">Питання й відповіді</h2>
 				<div class="faq">
 					<details><summary>Чи зобов’язаний роботодавець вести табель обліку робочого часу?</summary><div class="a"><p>Для працівників за трудовим договором роботодавець має вести облік робочого часу, і табель — найпоширеніший спосіб це робити. Форму компанія зазвичай визначає сама, часто беручи за основу типову форму П-5. Конкретні вимоги до вашого випадку краще уточнити в бухгалтерії або в юриста.</p></div></details>

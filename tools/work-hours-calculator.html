@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Work Hours Calculator: Weekly Timesheet With Breaks</title>
+	<meta name="description" content="Free work hours calculator: enter start, end and break for each day and get daily and weekly hours, decimal hours, overtime and a CSV timesheet.">
+	<link rel="canonical" href="https://timesheet-tracker.com/tools/work-hours-calculator.html">
+	<meta name="robots" content="index, follow, max-image-preview:large">
+	<meta name="author" content="Timesheet Tracker team">
+	<meta name="theme-color" content="#f5f6fb">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+	<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+	<meta property="og:type" content="article">
+	<meta property="og:site_name" content="Timesheet Tracker">
+	<meta property="og:title" content="Work Hours Calculator: Weekly Timesheet With Breaks">
+	<meta property="og:description" content="Free work hours calculator: enter start, end and break for each day and get daily and weekly hours, decimal hours, overtime and a CSV timesheet.">
+	<meta property="og:url" content="https://timesheet-tracker.com/tools/work-hours-calculator.html">
+	<meta property="og:image" content="https://timesheet-tracker.com/og-image.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="article:published_time" content="2026-12-01">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+	<link rel="stylesheet" href="/css/landing.css">
+	<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "Article",
+	"headline": "Work hours calculator for your weekly timesheet",
+	"description": "Free work hours calculator: enter start, end and break for each day and get daily and weekly hours, decimal hours, overtime and a CSV timesheet.",
+	"datePublished": "2026-12-01",
+	"dateModified": "2026-12-01",
+	"inLanguage": "en",
+	"mainEntityOfPage": "https://timesheet-tracker.com/tools/work-hours-calculator.html",
+	"image": "https://timesheet-tracker.com/og-image.png",
+	"author": {
+		"@type": "Organization",
+		"name": "Timesheet Tracker team",
+		"url": "https://timesheet-tracker.com/"
+	},
+	"publisher": {
+		"@type": "Organization",
+		"name": "Timesheet Tracker",
+		"url": "https://timesheet-tracker.com/",
+		"logo": {
+			"@type": "ImageObject",
+			"url": "https://timesheet-tracker.com/apple-touch-icon.png"
+		}
+	}
+}
+	</script>
+	<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "BreadcrumbList",
+	"itemListElement": [
+		{
+			"@type": "ListItem",
+			"position": 1,
+			"name": "Home",
+			"item": "https://timesheet-tracker.com/"
+		},
+		{
+			"@type": "ListItem",
+			"position": 2,
+			"name": "Guides",
+			"item": "https://timesheet-tracker.com/articles/"
+		},
+		{
+			"@type": "ListItem",
+			"position": 3,
+			"name": "Work hours calculator",
+			"item": "https://timesheet-tracker.com/tools/work-hours-calculator.html"
+		}
+	]
+}
+	</script>
+	<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "FAQPage",
+	"mainEntity": [
+		{
+			"@type": "Question",
+			"name": "How do I calculate hours worked with a lunch break?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Subtract the start time from the end time, then subtract the unpaid lunch break. 08:30 to 17:00 with a 45-minute lunch is 8 h 30 min − 45 min = 7 h 45 min, or 7.75 decimal hours."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How do I convert minutes to decimal hours?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Divide the minutes by 60. 15 minutes is 0.25, 30 is 0.5, 45 is 0.75. So 6 h 20 min is 6.33 hours."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How do I calculate hours for a shift that ends after midnight?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Add 24 hours to the end time before subtracting. A shift from 22:00 to 06:00 is 30:00 − 22:00 = 8 hours. The calculator does this automatically when the end time is earlier than the start."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Is my data saved or sent anywhere?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "No. The calculator runs entirely in your browser. Use Download CSV timesheet to keep a copy."
+			}
+		}
+	]
+}
+	</script>
+	<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "WebApplication",
+	"name": "Work hours calculator",
+	"url": "https://timesheet-tracker.com/tools/work-hours-calculator.html",
+	"description": "Free work hours calculator: enter start, end and break for each day and get daily and weekly hours, decimal hours, overtime and a CSV timesheet.",
+	"applicationCategory": "UtilitiesApplication",
+	"operatingSystem": "Any",
+	"browserRequirements": "Requires JavaScript",
+	"offers": {
+		"@type": "Offer",
+		"price": "0",
+		"priceCurrency": "USD"
+	},
+	"publisher": {
+		"@type": "Organization",
+		"name": "Timesheet Tracker",
+		"url": "https://timesheet-tracker.com/"
+	}
+}
+	</script>
+	<script src="/js/landing.js" defer></script>
+	<script src="/js/tools.js" defer></script>
+	<!-- Yandex.Metrika counter -->
+	<script>
+		(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
+		for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+		k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+		(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+		ym(113838536, "init", {clickmap: true, trackLinks: true, accurateTrackBounce: true});
+	</script>
+</head>
+<body>
+	<noscript><div><img src="https://mc.yandex.ru/watch/113838536" width="1" height="1" style="position:absolute;left:-9999px" alt=""></div></noscript>
+	<a class="skip" href="#main">Skip to content</a>
+	<header class="site-header">
+		<nav class="wrap nav" aria-label="Main">
+			<a class="brand" href="/"><img src="/img/mark.svg" width="30" height="30" alt=""><span>Timesheet Tracker</span></a>
+			<ul class="nav-links">
+				<li><a href="/#how">How it works</a></li>
+				<li><a href="/#features">Features</a></li>
+				<li><a href="/#privacy">Privacy</a></li>
+				<li><a href="/#compare">Compare</a></li>
+				<li><a href="/articles/">Guides</a></li>
+			</ul>
+			<div class="nav-cta">
+				<a class="btn btn-primary btn-sm" href="https://apps.microsoft.com/detail/9n1vml91q1lx?cid=site-nav-work-hours-calculator" rel="noopener">Get the app</a>
+				<button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
+			</div>
+		</nav>
+	</header>
+
+	<main id="main">
+		<section class="page-hero">
+			<div class="aurora" aria-hidden="true"></div>
+			<div class="wrap">
+				<ol class="crumbs">
+					<li><a href="/">Home</a></li>
+					<li><a href="/articles/">Guides</a></li>
+					<li>Work hours calculator</li>
+				</ol>
+				<h1>Work hours calculator for your weekly timesheet</h1>
+				<p class="dek">Enter start, end and break for each day. Get daily and weekly totals, decimal hours and overtime, then download a CSV timesheet.</p>
+				<div class="byline">
+					<img src="/img/mark.svg" width="28" height="28" alt="">
+					<span>By <b>Timesheet Tracker team</b></span>
+					<span>·</span>
+					<time datetime="2026-12-01">December 1, 2026</time>
+					<span>·</span>
+					<span>4 min read</span>
+				</div>
+			</div>
+		</section>
+
+		<div class="article-layout">
+			<article class="prose">
+				<div class="tldr">
+					<b>Short answer</b>
+					<ul>
+						<li>Hours worked in a day = <strong>end time − start time − unpaid break</strong>. 09:00 to 17:30 with a 30-minute break is 8 hours.</li>
+						<li>If a shift ends after midnight, add 24 hours to the end time before subtracting.</li>
+						<li>To get decimal hours, divide the minutes by 60: 7 h 45 min is 7.75 hours.</li>
+						<li>The calculator below does a whole week, flags hours over your weekly limit and exports a CSV timesheet.</li>
+					</ul>
+				</div>
+
+				<section class="tool" id="hours-tool" aria-labelledby="calc">
+					<h2 id="calc">Weekly work hours calculator</h2>
+					<table class="week">
+						<thead><tr><th>Day</th><th>Start</th><th>End</th><th>Break (min)</th><th>Hours</th></tr></thead>
+						<tbody>
+							<tr data-day="Monday"><th scope="row">Mon</th><td><input class="start" type="time" step="300" value="09:00" aria-label="Monday start"></td><td><input class="end" type="time" step="300" value="17:30" aria-label="Monday end"></td><td><input class="brk" type="text" inputmode="numeric" value="30" aria-label="Monday break in minutes"></td><td class="h">—</td></tr>
+							<tr data-day="Tuesday"><th scope="row">Tue</th><td><input class="start" type="time" step="300" value="09:00" aria-label="Tuesday start"></td><td><input class="end" type="time" step="300" value="17:30" aria-label="Tuesday end"></td><td><input class="brk" type="text" inputmode="numeric" value="30" aria-label="Tuesday break in minutes"></td><td class="h">—</td></tr>
+							<tr data-day="Wednesday"><th scope="row">Wed</th><td><input class="start" type="time" step="300" value="09:00" aria-label="Wednesday start"></td><td><input class="end" type="time" step="300" value="17:30" aria-label="Wednesday end"></td><td><input class="brk" type="text" inputmode="numeric" value="30" aria-label="Wednesday break in minutes"></td><td class="h">—</td></tr>
+							<tr data-day="Thursday"><th scope="row">Thu</th><td><input class="start" type="time" step="300" value="09:00" aria-label="Thursday start"></td><td><input class="end" type="time" step="300" value="17:30" aria-label="Thursday end"></td><td><input class="brk" type="text" inputmode="numeric" value="30" aria-label="Thursday break in minutes"></td><td class="h">—</td></tr>
+							<tr data-day="Friday"><th scope="row">Fri</th><td><input class="start" type="time" step="300" value="09:00" aria-label="Friday start"></td><td><input class="end" type="time" step="300" value="17:30" aria-label="Friday end"></td><td><input class="brk" type="text" inputmode="numeric" value="30" aria-label="Friday break in minutes"></td><td class="h">—</td></tr>
+							<tr data-day="Saturday"><th scope="row">Sat</th><td><input class="start" type="time" step="300" value="" aria-label="Saturday start"></td><td><input class="end" type="time" step="300" value="" aria-label="Saturday end"></td><td><input class="brk" type="text" inputmode="numeric" value="" aria-label="Saturday break in minutes"></td><td class="h">—</td></tr>
+							<tr data-day="Sunday"><th scope="row">Sun</th><td><input class="start" type="time" step="300" value="" aria-label="Sunday start"></td><td><input class="end" type="time" step="300" value="" aria-label="Sunday end"></td><td><input class="brk" type="text" inputmode="numeric" value="" aria-label="Sunday break in minutes"></td><td class="h">—</td></tr>
+						</tbody>
+					</table>
+					<div class="tool-row">
+						<label>Weekly limit (hours)
+							<input id="wh-limit" class="num" type="text" inputmode="decimal" value="40">
+						</label>
+						<label>Hourly rate (optional)
+							<input id="wh-rate" class="num" type="text" inputmode="decimal" placeholder="0.00">
+						</label>
+					</div>
+					<div class="out" aria-live="polite">
+						<div><small>Total (h:mm)</small><b id="wh-total">—</b></div>
+						<div><small>Total (decimal)</small><b id="wh-total-dec">—</b></div>
+						<div><small>Over the limit</small><b id="wh-over">—</b></div>
+						<div><small>Pay</small><b id="wh-pay">—</b></div>
+					</div>
+					<div class="btns">
+						<button type="button" class="btn btn-primary btn-sm" id="wh-csv">Download CSV timesheet</button>
+						<button type="button" class="btn btn-ghost btn-sm" id="wh-clear">Clear the week</button>
+					</div>
+					<p style="margin:12px 0 0;font-size:13.5px;color:var(--muted)">Runs in your browser. Nothing you enter is sent anywhere.</p>
+				</section>
+
+				<h2 id="formula">How to calculate hours worked</h2>
+				<ol>
+					<li><strong>Write start and end times in 24-hour format.</strong> 5:30 pm is 17:30. This removes most mistakes.</li>
+					<li><strong>Subtract start from end.</strong> 17:30 − 09:00 = 8 h 30 min.</li>
+					<li><strong>Subtract unpaid breaks.</strong> 8 h 30 min − 30 min = 8 h. Paid breaks stay in.</li>
+					<li><strong>Handle night shifts.</strong> 22:00 to 06:00: add 24 h to the end (30:00 − 22:00) = 8 h.</li>
+					<li><strong>Add up the week</strong> and compare it with your contract or the limit your employer uses.</li>
+				</ol>
+				<div class="callout">Overtime rules differ by country, contract and employer. The calculator only compares your total with the weekly limit you enter. It is not payroll or legal advice.</div>
+
+				<h2 id="decimal">Minutes to decimal hours chart</h2>
+				<p>Many timesheets and invoices want decimal hours. Divide minutes by 60 and round to two places:</p>
+				<table>
+					<thead><tr><th>Minutes</th><th>Decimal</th><th>Minutes</th><th>Decimal</th></tr></thead>
+					<tbody>
+						<tr><td>5</td><td>0.08</td><td>35</td><td>0.58</td></tr>
+						<tr><td>10</td><td>0.17</td><td>40</td><td>0.67</td></tr>
+						<tr><td>15</td><td>0.25</td><td>45</td><td>0.75</td></tr>
+						<tr><td>20</td><td>0.33</td><td>50</td><td>0.83</td></tr>
+						<tr><td>25</td><td>0.42</td><td>55</td><td>0.92</td></tr>
+						<tr><td>30</td><td>0.50</td><td>60</td><td>1.00</td></tr>
+					</tbody>
+				</table>
+
+				<h2 id="jira">If your hours go into Jira</h2>
+				<p>A weekly total is the easy part. If you also have to split those hours across Jira issues, the hard part is remembering which ticket ate Wednesday afternoon. Two things help: log hours and minutes rather than days (see the <a href="/tools/jira-time-calculator.html">Jira time calculator</a> for why), and use a short Friday routine like the one in <a href="/articles/fill-timesheet-in-10-minutes.html">how to fill your weekly timesheet in 10 minutes</a>.</p>
+				<p>Or skip the reconstruction entirely. Timesheet Tracker records your day on your own PC (active app, window title, browser domain, idle time), finds Jira keys such as <code>ABC-123</code> in titles and branch names, and drafts one worklog per task for you to confirm.</p>
+				<figure class="shot">
+					<img src="/img/app/en-us/07.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Timesheet Tracker week view: 38h 20m drafted from the week's activity, ready to confirm.">
+					<figcaption>Your week is ready: 38h 20m. A weekly timesheet by Friday, without rebuilding it from memory.</figcaption>
+				</figure>
+				<h2 id="faq">Frequently asked questions</h2>
+					<h3>How do I calculate hours worked with a lunch break?</h3>
+					<p>Subtract the start time from the end time, then subtract the unpaid lunch break. 08:30 to 17:00 with a 45-minute lunch is 8 h 30 min − 45 min = 7 h 45 min, or 7.75 decimal hours.</p>
+					<h3>How do I convert minutes to decimal hours?</h3>
+					<p>Divide the minutes by 60. 15 minutes is 0.25, 30 is 0.5, 45 is 0.75. So 6 h 20 min is 6.33 hours.</p>
+					<h3>How do I calculate hours for a shift that ends after midnight?</h3>
+					<p>Add 24 hours to the end time before subtracting. A shift from 22:00 to 06:00 is 30:00 − 22:00 = 8 hours. The calculator does this automatically when the end time is earlier than the start.</p>
+					<h3>Is my data saved or sent anywhere?</h3>
+					<p>No. The calculator runs entirely in your browser. Use <em>Download CSV timesheet</em> to keep a copy.</p>
+
+				<section class="article-cta" id="get-app">
+					<h2>Stop rebuilding your week from memory</h2>
+					<p>Timesheet Tracker records your working day on your own PC, finds Jira keys on its own and drafts one worklog per task. You review, then it posts native Jira worklogs. Free download from the Microsoft Store with a 14-day free trial of Pro.</p>
+					<div class="get-app">
+						<a class="btn btn-primary btn-store" href="https://apps.microsoft.com/detail/9n1vml91q1lx?cid=site-tool-work-hours" rel="noopener"><span class="ms" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Get it from Microsoft Store</span></a>
+					</div>
+				</section>
+
+				<aside class="related">
+					<h2>Related</h2>
+					<ul>
+						<li><a href="/tools/jira-time-calculator.html">Jira time calculator: 1w 2d 3h to hours</a></li>
+						<li><a href="/articles/fill-timesheet-in-10-minutes.html">How to fill your weekly timesheet in 10 minutes</a></li>
+						<li><a href="/articles/automatic-time-tracking-software-windows.html">Automatic time tracking software for Windows</a></li>
+					</ul>
+				</aside>
+			</article>
+
+			<aside class="toc" aria-label="On this page">
+				<b>On this page</b>
+				<ol>
+					<li><a href="#calc">Calculator</a></li>
+					<li><a href="#formula">How to calculate hours worked</a></li>
+					<li><a href="#decimal">Minutes to decimal hours</a></li>
+					<li><a href="#jira">If your hours go into Jira</a></li>
+					<li><a href="#faq">FAQ</a></li>
+				</ol>
+				<div class="toc-cta">
+					<b style="margin:0;color:var(--ink);font-size:15px;letter-spacing:-.01em;text-transform:none">Timesheet Tracker</b>
+					<p>The timesheet that fills itself. Free in the Microsoft Store.</p>
+					<a class="btn btn-primary btn-sm" href="https://apps.microsoft.com/detail/9n1vml91q1lx?cid=site-nav-work-hours-calculator" rel="noopener">Get the app</a>
+				</div>
+			</aside>
+		</div>
+	</main>
+
+	<footer class="site-footer">
+		<div class="wrap">
+			<div class="foot-grid">
+				<div class="foot-about">
+					<a class="brand" href="/"><img src="/img/mark.svg" width="30" height="30" alt=""><span>Timesheet Tracker</span></a>
+					<p>Automatic time tracking and an AI timesheet for Jira, on Windows. Local-first. No screenshots.</p>
+				</div>
+				<div>
+					<h4>Product</h4>
+					<ul>
+						<li><a href="/#how">How it works</a></li>
+						<li><a href="/#privacy">Privacy by design</a></li>
+						<li><a href="/#compare">Comparison</a></li>
+						<li><a href="/#faq">FAQ</a></li>
+					</ul>
+				</div>
+				<div>
+					<h4>Guides</h4>
+					<ul>
+						<li><a href="/articles/how-to-log-time-in-jira.html">Log time in Jira</a></li>
+						<li><a href="/articles/automatic-time-tracking-software-windows.html">Automatic time tracking</a></li>
+						<li><a href="/articles/tempo-timesheets-alternatives.html">Tempo alternatives</a></li>
+						<li><a href="/articles/fill-timesheet-in-10-minutes.html">Timesheet in 10 minutes</a></li>
+						<li><a href="/articles/ai-timesheet.html">AI timesheet</a></li>
+						<li><a href="/tools/work-hours-calculator.html">Work hours calculator</a></li>
+						<li><a href="/compare/7pace-vs-tempo.html">7pace vs Tempo</a></li>
+						<li><a href="/compare/memtime-alternative.html">Memtime alternative</a></li>
+						<li><a href="/compare/timely-alternative.html">Timely alternative</a></li>
+						<li><a href="/compare/clockify-jira.html">Clockify for Jira</a></li>
+					</ul>
+				</div>
+				<div>
+					<h4>Company</h4>
+					<ul>
+						<li><a href="mailto:help@timesheet-tracker.com">help@timesheet-tracker.com</a></li>
+						<li><a href="/privacy.html">Privacy policy</a></li>
+						<li><a href="/terms.html">Terms</a></li>
+					</ul>
+				</div>
+			</div>
+			<nav class="foot-langs" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="true">English</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pl/" hreflang="pl" lang="pl">Polski</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/uk/" hreflang="uk" lang="uk">Українська</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></nav>
+			<div class="foot-bottom">
+				<span>© <span data-year>2026</span> Timesheet Tracker. Jira is a trademark of Atlassian. Not affiliated with Atlassian or Microsoft.</span>
+				<span>Made for people who log their own time.</span>
+			</div>
+		</div>
+	</footer>
+</body>
+</html>

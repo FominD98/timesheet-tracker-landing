@@ -7,7 +7,7 @@
 	<meta name="description" content="Etat, zlecenie czy B2B: kto prowadzi ewidencję czasu pracy, jak rejestrować godziny w Jira przez worklogi i jak zamknąć miesiąc bez zgadywania.">
 	<link rel="canonical" href="https://timesheet-tracker.com/pl/articles/ewidencja-czasu-pracy-jira.html">
 	<meta name="robots" content="index, follow, max-image-preview:large">
-	<meta name="author" content="AI Timesheet team">
+	<meta name="author" content="Timesheet Tracker team">
 	<meta name="theme-color" content="#f5f6fb">
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 	<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -38,7 +38,7 @@
 		"inLanguage": "pl",
 		"mainEntityOfPage": "https://timesheet-tracker.com/pl/articles/ewidencja-czasu-pracy-jira.html",
 		"image": "https://timesheet-tracker.com/og-image.png",
-		"author": {"@type": "Organization", "name": "AI Timesheet team", "url": "https://timesheet-tracker.com/pl/"},
+		"author": {"@type": "Organization", "name": "Timesheet Tracker team", "url": "https://timesheet-tracker.com/pl/"},
 		"publisher": {"@type": "Organization", "name": "Timesheet Tracker", "url": "https://timesheet-tracker.com/", "logo": {"@type": "ImageObject", "url": "https://timesheet-tracker.com/apple-touch-icon.png"}}
 	}
 	</script>
@@ -108,7 +108,7 @@
 				<p class="dek">Etat, zlecenie czy B2B — kto naprawdę prowadzi ewidencję godzin, co z tego da się oprzeć na worklogach w Jira i jak zamknąć miesiąc w kwadrans zamiast w piątkowy wieczór.</p>
 				<div class="byline">
 					<img src="/img/mark.svg" width="28" height="28" alt="">
-					<span>Autor: <b>AI Timesheet team</b></span>
+					<span>Autor: <b>Timesheet Tracker team</b></span>
 					<span>·</span>
 					<time datetime="2026-10-29">29 października 2026</time>
 					<span>·</span>
@@ -185,6 +185,10 @@
 				<p>Ta rutyna ma jedną słabość: codzienny krok wymaga pamiętania, co się robiło. I właśnie ten krok najłatwiej zautomatyzować.</p>
 
 				<h2 id="automatyzacja">Jak zautomatyzować rejestrację czasu pracy</h2>
+				<figure class="shot">
+					<img src="/img/app/pl-pl/03.webp" width="1280" height="720" loading="lazy" decoding="async" alt="AI porządkuje Twój dzień. Jedno kliknięcie przypisuje każdy blok do właściwego zadania Jira.">
+					<figcaption>AI porządkuje Twój dzień. Jedno kliknięcie przypisuje każdy blok do właściwego zadania Jira.</figcaption>
+				</figure>
 				<p>Stoper nie rozwiązuje problemu: trzeba go włączyć, wyłączyć i przełączać przy każdej zmianie zadania, a programista zmienia kontekst kilkanaście razy dziennie. Lepiej odtwarzać dzień z aktywności, którą i tak generujesz:</p>
 				<ul>
 					<li><strong>Gałęzie git.</strong> Gałąź <code>feature/BILL-142-eksport-faktur</code> w tytule okna IDE jednoznacznie wskazuje zadanie.</li>
@@ -194,6 +198,10 @@
 				<p>Na tym pomyśle opiera się <a href="/pl/">Timesheet Tracker</a> — w Microsoft Store jako „Ewidencja czasu pracy i timesheet - AI dla Jira”. Aplikacja działa w zasobniku Windows i lokalnie zapisuje aktywny program, tytuł okna, domenę w przeglądarce oraz bezczynność i blokadę ekranu. Klucze Jira z tytułów, adresów i gałęzi git przypisuje na Twoim komputerze, bez AI. Resztę dnia porządkuje przycisk <b>„Sortuj mój dzień”</b>: AI dopasowuje pozostałe bloki do Twoich zadań w Jira i pisze jeden tekst worklogu na zadanie. Ty przeglądasz wynik, poprawiasz przyciskiem „Zmień zadanie” albo „Nie praca”, klikasz „Zatwierdź dzień” i „Wyślij do Jira” — do Jira Cloud lub Jira Server / Data Center, bez duplikatów. Jeśli potrzebujesz zestawienia dla klienta, „Eksportuj CSV” daje kartę czasu pracy według zadań.</p>
 				<p>Nie ma tu zrzutów ekranu, keyloggera ani raportów dla przełożonego — to osobiste narzędzie dla osoby, która loguje swój czas, a nie system RCP. Jeśli nie chcesz, żeby cokolwiek trafiało do AI, włącz tryb „Bez AI”. Interfejs i treść worklogów są po polsku.</p>
 
+				<figure class="shot">
+					<img src="/img/app/pl-pl/06.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Do Jira jednym kliknięciem. Jira Cloud oraz Jira Server / Data Center. Bez duplikatów, z automatycznym ponawianiem.">
+					<figcaption>Do Jira jednym kliknięciem. Jira Cloud oraz Jira Server / Data Center. Bez duplikatów, z automatycznym ponawianiem.</figcaption>
+				</figure>
 				<h2 id="faq">Najczęstsze pytania</h2>
 				<div class="faq">
 					<details><summary>Czy worklogi w Jira to ewidencja czasu pracy w rozumieniu Kodeksu pracy?</summary><div class="a"><p>Nie. Ewidencję czasu pracy pracownika prowadzi pracodawca (art. 149 Kodeksu pracy) i obejmuje ona m.in. godziny pracy w poszczególnych dobach, nadgodziny i nieobecności. Worklogi w Jira pokazują, nad którymi zadaniami spędzono czas. Firma może z nich korzystać przy rozliczaniu projektów, ale same w sobie nie zastępują ewidencji prowadzonej przez pracodawcę.</p></div></details>
