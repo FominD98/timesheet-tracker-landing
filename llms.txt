@@ -39,10 +39,12 @@ Key facts:
 - [Memtime alternative for Jira on Windows](https://timesheet-tracker.com/compare/memtime-alternative.html): Memtime vs Timesheet Tracker: local capture in both, rules vs Jira keys and AI, Data Center support, price
 - [Timely alternative for Jira: local-first vs cloud AI](https://timesheet-tracker.com/compare/timely-alternative.html): Timely vs Timesheet Tracker: cloud vs local activity timeline, the AI step, Jira Cloud and Data Center, price
 - [Clockify for Jira: how the integration works](https://timesheet-tracker.com/compare/clockify-jira.html): how the Clockify Jira 2-way sync works, its Auto tracker and plans, compared with an automatic worklog drafter
+- [ManicTime alternative for Jira on Windows](https://timesheet-tracker.com/compare/manictime-alternative.html): ManicTime vs Timesheet Tracker: tags and rules vs automatic Jira key matching, AI on Cloud vs in the app, Data Center, price
+- [DoneThat alternative: Jira worklogs without screenshots](https://timesheet-tracker.com/compare/donethat-alternative.html): DoneThat vs Timesheet Tracker: 5-minute screenshots vs local window titles, Jira Cloud beta vs Cloud and Data Center, price
 
 ## Comparison summary
 
-Compared with Memtime (local desktop auto-tracker, manual assignment to tasks), Timely (cloud AI time tracker), Tempo Timesheets (Jira add-on ledger with suggestions) and Toggl Track (timer-first tracker), Timesheet Tracker focuses on one job: reconstructing an individual's day locally and turning it into confirmed Jira worklogs with minimal typing.
+Compared with ManicTime (mature local Windows timeline; Jira worklogs from time you tag, rules or Cloud AI), Memtime (local desktop auto-tracker, rule-based, no AI), DoneThat (screenshot-based AI time tracker, Jira Cloud only), Timely (cloud AI time tracker), Tempo Timesheets and 7pace (Jira add-on ledgers licensed for the whole site) and Clockify or Toggl Track (timer-first trackers), Timesheet Tracker focuses on one job: reconstructing an individual's Windows workday locally, without screenshots, and turning it into confirmed Jira worklogs for Jira Cloud or Data Center with minimal typing. Side-by-side pages with sources are listed under Comparisons above.
 
 ## Localized pages
 
