@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Privacy Policy | Pero</title>
+	<meta name="description" content="How Pero handles your text: it is sent only when you choose an action, Pero Cloud doesn't store or log it, and demo mode sends nothing.">
+	<link rel="canonical" href="https://timesheet-tracker.com/pero/privacy/">
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#f5f6fb">
+	<link rel="icon" href="/pero/img/pero-mark.png" type="image/png">
+	<link rel="apple-touch-icon" href="/pero/img/pero-mark.png">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Pero">
+	<meta property="og:title" content="Privacy Policy | Pero">
+	<meta property="og:description" content="How Pero handles your text: it is sent only when you choose an action, Pero Cloud doesn't store or log it, and demo mode sends nothing.">
+	<meta property="og:url" content="https://timesheet-tracker.com/pero/privacy/">
+	<meta property="og:image" content="https://timesheet-tracker.com/pero/img/pero-1024.png">
+	<meta name="twitter:card" content="summary">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+	<link rel="stylesheet" href="/css/landing.css">
+	<link rel="stylesheet" href="/pero/pero.css">
+	<script src="/js/landing.js" defer></script>
+</head>
+<body>
+	<a class="skip" href="#main">Skip to content</a>
+	<header class="site-header">
+		<nav class="wrap nav" aria-label="Main">
+			<a class="brand" href="/pero/"><img src="/pero/img/pero-mark.png" width="30" height="30" alt=""><span>Pero</span></a>
+			<ul class="nav-links">
+				<li><a href="/pero/#how">How it works</a></li>
+				<li><a href="/pero/#features">Features</a></li>
+				<li><a href="/pero/#pricing">Pricing</a></li>
+				<li><a href="/pero/#privacy">Privacy</a></li>
+				<li><a href="/pero/#faq">FAQ</a></li>
+			</ul>
+			<div class="nav-cta">
+				<a class="btn btn-primary btn-sm" href="/pero/#get">Get Pero</a>
+				<button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
+			</div>
+		</nav>
+	</header>
+
+	<main id="main">
+		<section class="page-hero">
+			<div class="aurora" aria-hidden="true"></div>
+			<div class="wrap">
+				<ol class="crumbs"><li><a href="/pero/">Pero</a></li><li>Privacy policy</li></ol>
+				<h1>Privacy policy</h1>
+				<p class="dek">How Pero, the Windows app, and its service Pero Cloud handle your text and data.</p>
+			</div>
+		</section>
+		<article class="legal prose">
+			<p><strong>Effective date:</strong> December 12, 2026</p>
+			<p>This policy covers Pero, the Windows app listed in the Microsoft Store as “Pero: AI Writing Assistant &amp; Grammar Checker”, and its service Pero Cloud. Questions and requests: <a href="mailto:help@timesheet-tracker.com">help@timesheet-tracker.com</a>.</p>
+			<h2 id="short-version">Short version</h2>
+			<ul>
+				<li>Pero sends text only when you pick an action (Fix, Rewrite, Translate…) in its panel.</li>
+				<li>The text goes to Pero Cloud, which passes it to an AI model (OpenAI) and streams the answer back. Pero Cloud does not store or log your text or the answer.</li>
+				<li>Pero knows your installation by a random ID, not by your name or email. We don't run ads or analytics in the app.</li>
+				<li>In demo mode nothing leaves your computer.</li>
+			</ul>
+
+			<h2 id="what-is-sent">What the app sends, and when</h2>
+			<p>Nothing is sent while you type or select text. When you press the shortcut and choose an action, the app sends to Pero Cloud:</p>
+			<ul>
+				<li>the selected text, or the text you typed or pasted into the panel (up to 20,000 characters);</li>
+				<li>the action and its options: the tone, the language to translate into, your own instruction for a custom command, and your reply rules if the action uses them;</li>
+				<li>the installation token (see below) and the app version.</li>
+			</ul>
+			<p>Pero Cloud builds the request to the AI model from these and sends it to <strong>OpenAI</strong> through the OpenAI API. OpenAI returns the answer, and Pero Cloud streams it to the app. Under OpenAI's API terms, data sent through the API is not used to train OpenAI's models; OpenAI may keep it for up to 30 days to detect abuse, under its own policy (<a href="https://openai.com/policies/api-data-usage-policies" rel="noopener">https://openai.com/policies/api-data-usage-policies</a>).</p>
+			<p><strong>Pero Cloud does not store your text or the answer, and does not write them to logs.</strong> For each request it logs only counters: the installation ID, the action (for example "fix"), the number of characters in and out, the number of tokens, how long it took, and the result (for example "ok" or "quota exceeded").</p>
+
+			<h2 id="installation">Installation, trial and subscription</h2>
+			<p>When it starts, the app registers with Pero Cloud. To run the free trial, the daily request limit and Pro subscriptions, Pero Cloud stores:</p>
+			<ul>
+				<li>a random installation ID (derived from a secret that the app creates and keeps in Windows Credential Manager);</li>
+				<li>a one-way hash of your Windows machine ID, so that reinstalling the app doesn't restart the trial (the machine ID itself is never sent);</li>
+				<li>the region set in Windows (for example "DE"), to know whether checkout is available in your country;</li>
+				<li>the app version, and when the installation was first and last seen;</li>
+				<li>the days on which you used Pero during the trial, and per day the number of requests and tokens;</li>
+				<li>the status of your subscription: plan, status and billing dates.</li>
+			</ul>
+
+			<h2 id="payments">Payments</h2>
+			<p>Pero Pro is sold by <strong>Paddle.com</strong>, our merchant of record, on Paddle's own checkout page in your browser. Paddle collects your email, country, postcode and payment details and shares with us only what we need to provide Pro: your email, customer and subscription IDs, plan, status and billing dates. We never see your card details. We use your email only to send a code when you restore your purchase on another PC, and to answer your messages. Paddle processes your data under its own privacy policy: <a href="https://www.paddle.com/legal/privacy" rel="noopener">https://www.paddle.com/legal/privacy</a>.</p>
+
+			<h2 id="storage">Where data is kept, and for how long</h2>
+			<p>Pero Cloud runs on Google Cloud in the EU (Cloud Run in Germany, Firestore in the EU multi-region). Installation, trial and subscription records, with their request counters, are kept while you use Pero and deleted on request. Like any web service, Google Cloud keeps request logs (time, address, status, IP address) for up to 30 days.</p>
+
+			<h2 id="on-your-computer">On your computer</h2>
+			<ul>
+				<li>Settings are saved in a file in your user profile. It holds no texts and no history of your requests.</li>
+				<li>The installation secret is kept in Windows Credential Manager.</li>
+				<li>Pero does not keep a history of your texts or answers.</li>
+				<li>When you press <strong>Replace</strong>, Pero pastes the result through the clipboard and then restores what was in your clipboard before.</li>
+				<li>Uninstalling Pero removes the app; the settings file and the secret stay unless you delete them.</li>
+			</ul>
+
+			<h2 id="demo-mode">Demo mode</h2>
+			<p>In demo mode Pero answers with simple built-in rules, without AI. It sends nothing over the network.</p>
+
+			<h2 id="what-we-dont-do">What we don't do</h2>
+			<p>No ads, no tracking or analytics in the app, no selling of data. Pero doesn't read anything until you press its shortcut, and doesn't take screenshots or record keystrokes.</p>
+
+			<h2 id="website">The website</h2>
+			<p>The Pero pages on timesheet-tracker.com are static and hosted on GitHub Pages. They load fonts from Google Fonts, and the checkout page loads Paddle.js to show Paddle's payment window. These providers may process your IP address and browser details to deliver the page. The Pero pages use no analytics and set no cookies of their own.</p>
+
+			<h2 id="children">Children</h2>
+			<p>Pero is not directed to children under 13 and we don't knowingly collect their data.</p>
+
+			<h2 id="rights">Your rights</h2>
+			<p>Depending on where you live, you may have the right to access, correct or delete your data, or to object to how we use it. Write to <a href="mailto:help@timesheet-tracker.com">help@timesheet-tracker.com</a> (from the email you paid with, if you bought Pro) and we'll handle the request.</p>
+
+			<h2 id="changes">Changes</h2>
+			<p>If we change how Pero handles data, we'll update this page and the effective date before the change takes effect.</p>
+		</article>
+	</main>
+
+	<footer class="site-footer">
+		<div class="wrap">
+			<div class="foot-grid">
+				<div class="foot-about">
+					<a class="brand" href="/pero/"><img src="/pero/img/pero-mark.png" width="30" height="30" alt=""><span>Pero</span></a>
+					<p>AI writing assistant and grammar checker for Windows. Select text in any app, press Ctrl+Alt+W, and fix, rewrite or translate it in place.</p>
+					<p>Questions: <a href="mailto:help@timesheet-tracker.com">help@timesheet-tracker.com</a></p>
+				</div>
+				<div>
+					<h4>Product</h4>
+					<ul>
+						<li><a href="/pero/#how">How it works</a></li>
+						<li><a href="/pero/#features">Features</a></li>
+						<li><a href="/pero/#pricing">Pricing</a></li>
+						<li><a href="/pero/#faq">FAQ</a></li>
+					</ul>
+				</div>
+				<div>
+					<h4>Legal</h4>
+					<ul>
+						<li><a href="/pero/privacy/">Privacy policy</a></li>
+						<li><a href="/pero/terms/">Terms of use</a></li>
+						<li><a href="/pero/terms/#refunds">Refund policy</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="foot-bottom">
+				<span>© <span data-year>2026</span> Pero. Microsoft and Windows are trademarks of Microsoft. Not affiliated with Microsoft or OpenAI.</span>
+				<span>Pero is made by the team behind <a href="/">Timesheet Tracker</a>.</span>
+			</div>
+		</div>
+	</footer>
+</body>
+</html>

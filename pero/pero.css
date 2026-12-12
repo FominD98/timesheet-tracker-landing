@@ -1,0 +1,220 @@
+/* Pero pages (/pero/): a few additions on top of /css/landing.css, same tokens and cards. */
+
+/* the hidden attribute must win over .btn { display: inline-flex } (checkout buttons) */
+[hidden] {
+	display: none !important;
+}
+
+/* checkout pages (body.co): checkout.css centres the text; also centre the heading blocks themselves */
+.co .page-hero h1,
+.co .page-hero .dek {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/* keyboard keys */
+kbd {
+	/* inline, not inline-block: no line break between a key and the punctuation after it */
+	display: inline;
+	font-family: var(--mono);
+	font-size: 0.8em;
+	line-height: 1.4;
+	padding: 0.05em 0.45em;
+	border-radius: 6px;
+	border: 1px solid var(--line2);
+	border-bottom-width: 2px;
+	background: #fff;
+	color: var(--ink);
+	white-space: nowrap;
+	vertical-align: 0.08em;
+}
+
+/* hero: badge with the app icon, "coming soon" store button, screenshot */
+.store-badge img {
+	width: 26px;
+	height: 26px;
+	border-radius: 7px;
+}
+
+.btn-store.is-soon {
+	background: rgba(255, 255, 255, 0.72);
+	color: var(--ink2);
+	border: 1px solid var(--line2);
+	box-shadow: 0 1px 2px rgba(20, 20, 50, 0.04), 0 6px 18px rgba(60, 50, 140, 0.08);
+	cursor: default;
+}
+
+.btn-store.is-soon:hover,
+.btn-store.is-soon:active {
+	transform: none;
+	color: var(--ink2);
+	background: rgba(255, 255, 255, 0.72);
+}
+
+.pero-shot {
+	width: 100%;
+	max-width: 860px;
+	margin: 52px auto 0;
+}
+
+.pero-shot img {
+	width: 100%;
+	height: auto;
+	border-radius: 22px;
+	border: 1px solid var(--glass-border);
+	background: #efeff1;
+	box-shadow: var(--shadow-win);
+}
+
+.pero-shot figcaption {
+	margin-top: 16px;
+	font-size: 14.5px;
+	line-height: 1.5;
+	color: var(--muted);
+	text-align: center;
+	text-wrap: balance;
+}
+
+/* feature cards: plain-text labels next to the mono examples */
+.feature .ex span {
+	font-size: 12.5px;
+	font-weight: 600;
+	padding: 3px 9px;
+	border-radius: 7px;
+	background: #f0f1f6;
+	color: var(--ink2);
+}
+
+/* pricing */
+.plans {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 18px;
+	max-width: 1080px;
+	margin: 0 auto;
+}
+
+.plan {
+	display: flex;
+	flex-direction: column;
+	padding: 28px;
+	border-radius: 24px;
+	background: var(--card);
+	border: 1px solid var(--glass-border);
+	box-shadow: var(--shadow-card);
+}
+
+.plan.best {
+	border-color: rgba(168, 85, 247, 0.28);
+	background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(248, 246, 255, 0.92));
+}
+
+.plan h3 {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 10px;
+	font-size: 19px;
+	letter-spacing: -0.02em;
+}
+
+.plan .price {
+	margin: 18px 0 0;
+	font-size: 46px;
+	font-weight: 800;
+	line-height: 1;
+	letter-spacing: -0.045em;
+	color: var(--ink);
+}
+
+.plan .price small {
+	margin-left: 4px;
+	font-size: 16px;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	color: var(--muted);
+}
+
+.plan .sub {
+	margin: 10px 0 18px;
+	font-size: 15px;
+	color: var(--muted);
+}
+
+.plan ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.plan li {
+	position: relative;
+	padding: 9px 0 9px 28px;
+	border-top: 1px solid var(--line);
+	font-size: 15.5px;
+	color: var(--ink2);
+}
+
+.plan li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 12px;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: var(--ok-bg) no-repeat center/12px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%2316a34a' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+.plan .after {
+	margin: auto 0 0;
+	padding-top: 16px;
+	font-size: 14.5px;
+	color: var(--muted);
+}
+
+.save-tag {
+	display: inline-block;
+	padding: 2px 9px;
+	border-radius: 999px;
+	background: var(--ok-bg);
+	color: var(--ok);
+	font-size: 12.5px;
+	font-weight: 700;
+	letter-spacing: 0;
+}
+
+/* legal pages: long URLs must not overflow on phones */
+.legal a {
+	overflow-wrap: break-word;
+}
+
+/* footer line about the team */
+.foot-bottom a {
+	color: var(--ink2);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+	.plans {
+		grid-template-columns: 1fr;
+		max-width: 560px;
+	}
+}
+
+@media (max-width: 640px) {
+	.pero-shot {
+		margin-top: 36px;
+	}
+	.pero-shot img {
+		border-radius: 14px;
+	}
+	.plan {
+		padding: 22px 20px;
+	}
+	.btn-store.is-soon {
+		font-size: 16px;
+		padding: 0 20px 0 16px;
+	}
+}
